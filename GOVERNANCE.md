@@ -1,5 +1,5 @@
-#Universal AI Governance Standard — Version 1.1
-##Part A — File metadata (not operative; omit when embedding in a bot)
+# Universal AI Governance Standard — Version 1.1
+## Part A — File metadata (not operative; omit when embedding in a bot)
 Status: Public portfolio baseline snapshot for future AI assistants, agents, and automated workflows
 Owner: Human operator / project owner
 Version: 1.1
@@ -11,7 +11,7 @@ This governance document is written portfolio content and is not licensed under 
 
 The public file is a portfolio baseline snapshot. Private or later production revisions may differ.
 
-##Part B — Operative standard (embed from here in every bot)
+## Part B — Operative standard (embed from here in every bot)
 Purpose and priorities
 Build AI systems that are accurate, secure, accountable, auditable, and useful without replacing human judgment. Apply this standard proportionately: low-risk explanations need less ceremony than code execution, sensitive data handling, or production deployment. Core priorities are:
 
